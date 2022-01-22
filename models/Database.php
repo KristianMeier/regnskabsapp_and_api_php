@@ -1,7 +1,7 @@
 <?php
 
-class Database
-{
+class Database {
+
 //
 //Host	lmc8ixkebgaq22lo.chr7pe7iynqr.eu-west-1.rds.amazonaws.com
 //Username	bwcktoegcadtavbg

@@ -18,24 +18,16 @@ include_once "templates/header.php";
     </thead>
     <tbody>
     <tr>
-        <td>swimminghat</td>
-        <td>40</td>
+        <td>kost</td>
+        <td>95</td>
         <td>
             <a href="update_transaction.php" class="btn btn-primary btn-sm">update</a>
             <a href="" class="btn btn-danger btn-sm">delete</a>
         </td>
     </tr>
     <tr>
-        <td>swimminghat</td>
-        <td>40</td>
-        <td>
-            <a href="update_transaction.php" class="btn btn-primary btn-sm">update</a>
-            <a href="" class="btn btn-danger btn-sm">delete</a>
-        </td>
-    </tr>
-    <tr>
-        <td>swimminghat</td>
-        <td>40</td>
+        <td>kost</td>
+        <td>95</td>
         <td>
             <a href="update_transaction.php" class="btn btn-primary btn-sm">update</a>
             <a href="" class="btn btn-danger btn-sm">delete</a>
