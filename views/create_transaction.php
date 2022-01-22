@@ -3,15 +3,15 @@ include_once "../views/templates/header.php";
 include_once "../models/Database.php";
 include_once "../controllers/Transactions.php";
 
-if($_GET){
+if($_POST){
 
     $database = new Database();
     $connected_databse = $database->connect_to_database();
 
     $transaction = new Transactions($connected_databse);
 
-    $transaction->description = $_GET['description'];
-    $transaction->amount = $_GET['amount'];
+    $transaction->description = $_POST['description'];
+    $transaction->amount = $_POST['amount'];
 
     $transaction->create_transaction();
     $transaction->save_attached_file_with_transaction();
@@ -54,7 +54,7 @@ if($_GET){
     <br>
 <?php
 
-if($_GET){
+if($_POST){
 
     echo "Transaction created successfully";
 

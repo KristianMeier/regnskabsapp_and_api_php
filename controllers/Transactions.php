@@ -27,7 +27,5 @@ class Transactions{
         $target_file = $target_dir . basename($_FILES["file_attached_to_transaction"]["name"]);
         move_uploaded_file($_FILES["file_attached_to_transaction"]["tmp_name"], $target_file);
 
-
-
     }
 }
