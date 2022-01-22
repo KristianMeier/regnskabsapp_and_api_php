@@ -22,7 +22,7 @@ include_once "templates/header.php";
         <td>95</td>
         <td>
             <a href="update_transaction.php" class="btn btn-primary btn-sm">update</a>
-            <a href="" class="btn btn-danger btn-sm">delete</a>
+            <a href="delete_transaction.php" class="btn btn-danger btn-sm">delete</a>
         </td>
     </tr>
     <tr>
@@ -30,7 +30,7 @@ include_once "templates/header.php";
         <td>95</td>
         <td>
             <a href="update_transaction.php" class="btn btn-primary btn-sm">update</a>
-            <a href="" class="btn btn-danger btn-sm">delete</a>
+            <a href="delete_transaction.php" class="btn btn-danger btn-sm">delete</a>
         </td>
     </tr>
     </tbody>
