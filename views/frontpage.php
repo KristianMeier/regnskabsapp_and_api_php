@@ -37,6 +37,3 @@ echo "
             </td>
         </tr>";
     }
-?>
-    </tbody>
-</table>
