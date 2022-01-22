@@ -38,4 +38,12 @@ class Transactions{
 
     }
 
+    function read_and_return_all_transctions(){
+
+        $sql_query = "SELECT * FROM regnskabs_db";
+
+        return $this->database_handler->query($sql_query);
+
+    }
+
 }
