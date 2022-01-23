@@ -3,13 +3,13 @@ include "../views/templates/header.php";
 ?>
 
 <h2>Documentation</h2>
-<p> You can write to this api, fx. using the example below.</p>
+<p> You can write to this api, fx. using an example below.</p>
 <br>
 <h4> Authorization:</h4>
-<p> We trust those who seek the deed og bookping adequate</p>
+<p> We trust those who seek the deed of bookping adequately.</p>
 <br>
 <h4> Endpoint</h4>
-<p> regnskabsapp.herukoapp.com/api/create_transaction_api.php</p>
+<p>  regnskabsapp.herukoapp.com/api/create_transaction_api.php</p>
 <br>
 <h4> Example PHP:</h4>
 <code>

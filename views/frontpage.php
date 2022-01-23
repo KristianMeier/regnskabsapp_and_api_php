@@ -12,6 +12,7 @@ $all_transactions = $transaction->read_and_return_all_transactions();
 echo "
 <a href='create_transaction.php' class='btn btn-success btn-sm'> Create Transaction </a>
 <a href='trial_balance.php' class='btn btn-primary btn-sm'> Trial Balance </a>
+<a href='../api/documentation.php' class='btn btn-primary btn-sm'> API Documentation </a>
 
 <br><br>
 
