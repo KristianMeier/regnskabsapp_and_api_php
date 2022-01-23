@@ -11,20 +11,22 @@ $transaction = new Transaction($connected_database);
 
 $received_data = json_decode(file_get_contents("php://input"));
 
-if (!empty($received_data->description)&&!empty($received_data->amount)){
+if (!empty($received_data->description)&&!empty($received_data->amount)) {
 
     $transaction->description = $received_data->description;
     $transaction->amount = $received_data->amount;
 
     $transaction->create_transaction();
 
-    // http resonse code
-    // Greate Succes
+    http_response_code(201);
 
+    echo json_encode("Transaction successfully created.");
 }
+
 else{
 
-    //http sdfs
-    //check out our documentation for examples.
+    http_response_code(400);
+
+    echo json_encode("Unable to create transaction. Please see documentation: https://regnskabsapp.herokuapp.com/api/documentation.php");
 
 }
