@@ -3,7 +3,15 @@ include_once "templates/header.php";
 include_once "../models/Database.php";
 include_once "../controllers/Transactions.php";
 
-?>
+$database = new Database();
+$connected_database = $database->connect_to_database();
+
+$transaction = new Transaction($connected_database);
+
+$income = $transaction->return_sum_of_income();
+$expenses = $transaction->return_sum_of_expenses();
+
+echo "
 
 <a href='frontpage.php' class='btn btn-primary btn-sm'> Frontpage </a>
 
@@ -12,7 +20,7 @@ include_once "../controllers/Transactions.php";
 <h3> Trial Balance </h3>
 
 <table class='table table-bordered'>
-    <thead class="table-dark">
+    <thead class='table-dark'>
         <tr>
             <td><b>Account</b></td>
             <td><b>Kroners</b></td>
@@ -21,15 +29,19 @@ include_once "../controllers/Transactions.php";
     <tbody>
         <tr>
             <td>Income</td>
-            <td>100</td>
+            <td>$income</td>
         </tr>
         <tr>
             <td>Expenses</td>
-            <td>-80</td>
+            <td>$expenses</td>
         </tr>
+
+";
+?>
+
         <tr>
             <td><b>Net Income</b></td>
-            <td><b>20</b></td>
+            <td><b>$net_income</b></td>
         </tr>
         <tr>
             <td></td>
@@ -37,26 +49,26 @@ include_once "../controllers/Transactions.php";
         </tr>
         <tr>
             <td>Bank Account</td>
-            <td>45</td>
+            <td>$bank_account</td>
         </tr>
         <tr>
             <td><b>Total Assets</b></td>
-            <td><b>45</b></td>
+            <td><b>$total_assets</b></td>
         </tr>
         <tr>
             <td></td>
             <td></td>
         </tr>
             <td>This Years Result</td>
-            <td>20</td>
+            <td>$this_years_result</td>
         </tr>
         <tr>
-            <td>Transfered From Former Years</td>
-            <td>25</td>
+            <td>Transferred From Former Years</td>
+            <td>$transferred_from_former_years</td>
         </tr>
         <tr>
             <td><b>Total Liabilities</b></td>
-            <td><b>45</b></td>
+            <td><b>$total_liabilities</b></td>
         </tr>
     </tbody>
 </table>

@@ -66,5 +66,27 @@ class Transaction{
         $this->database_handler->query($sql_query);
 
     }
+//
+//$income = $transaction->return_sum_of_income();
+//$expenses = $transaction->return_sum_of_expenses();
+//
+
+    function return_sum_of_income(){
+
+        $sql_query = "SELECT sum(amount) as sum_income FROM regnskabs_db WHERE amount > 0;";
+
+        return $this->database_handler->query($sql_query)->fetch()['sum_income'];
+
+    }
+
+    function return_sum_of_expenses(){
+
+        $sql_query = "SELECT sum(amount) as sum_expenses FROM regnskabs_db WHERE amount < 0;";
+
+        return $this->database_handler->query($sql_query)->fetch()['sum_expenses'];
+
+    }
+
+
 
 }
