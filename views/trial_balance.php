@@ -1,5 +1,8 @@
 <?php
 include_once "templates/header.php";
+include_once "../models/Database.php";
+include_once "../controllers/Transactions.php";
+
 ?>
 
 <a href='frontpage.php' class='btn btn-primary btn-sm'> Frontpage </a>

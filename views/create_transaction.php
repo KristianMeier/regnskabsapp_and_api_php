@@ -6,9 +6,9 @@ include_once "../controllers/Transactions.php";
 if($_POST){
 
     $database = new Database();
-    $connected_databse = $database->connect_to_database();
+    $connected_database = $database->connect_to_database();
 
-    $transaction = new Transactions($connected_databse);
+    $transaction = new Transaction($connected_database);
 
     $transaction->description = $_POST['description'];
     $transaction->amount = $_POST['amount'];

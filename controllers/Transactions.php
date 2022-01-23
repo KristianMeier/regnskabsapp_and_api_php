@@ -1,6 +1,6 @@
 <?php
 
-class Transactions{
+class Transaction{
 
     public string $description;
     public string $amount;
@@ -37,5 +37,34 @@ class Transactions{
         $this->database_handler->exec($sql_query);
 
     }
-    
+
+    function read_and_return_all_transactions(){
+
+        $sql_query = "SELECT * FROM regnskabs_db";
+
+        return $this->database_handler->query($sql_query);
+
+    }
+
+    function read_transaction_to_be_updated(){
+
+        $sql_query = "SELECT * FROM regnskabs_db WHERE id=$this->id";
+
+        $transaction_to_be_updated=$this->database_handler->query($sql_query)->fetch();
+
+        $this->id = $transaction_to_be_updated['id'];
+        $this->description = $transaction_to_be_updated['description'];
+        $this->amount = $transaction_to_be_updated['amount'];
+
+    }
+
+    function update_transaction(){
+
+        $sql_query = "UPDATE regnskabs_db SET description = \"$this->description\", amount = \"$this->amount\" 
+            WHERE id = \"$this->id\"";
+
+        $this->database_handler->query($sql_query);
+
+    }
+
 }
