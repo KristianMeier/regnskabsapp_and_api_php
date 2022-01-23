@@ -10,6 +10,16 @@ $transaction = new Transaction($connected_database);
 
 $income = $transaction->return_sum_of_income();
 $expenses = $transaction->return_sum_of_expenses();
+$net_income = $transaction->return_net_income();
+
+$transferred_from_former_years = 1000;
+$bank_account = $net_income + $transferred_from_former_years;
+$total_assets = $bank_account;
+
+$this_years_result = $net_income;
+$total_liabilities = $this_years_result + $transferred_from_former_years;
+
+($income??0);
 
 echo "
 
@@ -35,10 +45,7 @@ echo "
             <td>Expenses</td>
             <td>$expenses</td>
         </tr>
-
-";
-?>
-
+        
         <tr>
             <td><b>Net Income</b></td>
             <td><b>$net_income</b></td>
@@ -72,3 +79,6 @@ echo "
         </tr>
     </tbody>
 </table>
+
+";
+
