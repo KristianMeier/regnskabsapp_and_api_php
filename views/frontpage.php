@@ -16,7 +16,7 @@ echo "
 
 <br><br>
 
-<table class='table table-bordered'>
+<table class='table table-bordered text-center'>
     <thead class='table-dark'>
     <tr>
         <td>description</td>

@@ -19,8 +19,6 @@ $total_assets = $bank_account;
 $this_years_result = $net_income;
 $total_liabilities = $this_years_result + $transferred_from_former_years;
 
-($income??0);
-
 echo "
 
 <a href='frontpage.php' class='btn btn-primary btn-sm'> Frontpage </a>
